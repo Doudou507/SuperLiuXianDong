@@ -2,10 +2,8 @@
 
 ## Sources
 
-- [错题集1-正文.md（完整题目）](sources/1-summary.md) — #错题集1 #错题集 #健身训练 #完整题目
 - [教学材料](sources/教学材料-summary.md) — #教学材料 #考试资料 #健身
 - [科学素养总结](sources/科学素养总结-summary.md) — #科学素养总结 #考试资料 #健身
-- [科学素养总结](sources/-summary.md) — #科学素养总结 #考试资料 #健身
 
 ## Wiki
 
