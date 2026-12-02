@@ -58,3 +58,11 @@ Page deleted.
 
 Ingested source "科学素养总结.md" → sources/-summary.md
 
+## [2026-12-02] removed | 教学材料.pdf
+
+Auto-cleanup: 1 wiki page(s) removed.
+
+## [2026-12-02] removed | 错题集1.pdf
+
+Auto-cleanup: 1 wiki page(s) removed.
+
